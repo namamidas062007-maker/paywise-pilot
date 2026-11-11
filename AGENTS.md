@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+
+- Keep the PayPilot overview at `/`; organize the dashboard's navigable screens in shared `src/components/paypilot/` modules, with server calls in `src/lib/*.functions.ts` so each screen uses the same shell and data contracts.
